@@ -1,0 +1,259 @@
+{
+  "capabilityDiscovery": {
+    "supportsAi": false,
+    "supportsApis": false,
+    "supportsHooks": false,
+    "supportsJobs": false,
+    "supportsSearch": false,
+    "supportsServices": false,
+    "supportsStorage": true,
+    "supportsWidgets": true,
+    "version": "2.0.0"
+  },
+  "compatibility": {
+    "minimumGreenfieldVersion": "0.1.0",
+    "minimumModulaHostVersion": "1.1.0",
+    "platforms": [
+      "server",
+      "web",
+      "ios",
+      "android"
+    ],
+    "protocolVersions": [
+      "greenfield.v1",
+      "modula-module-standard.v1"
+    ]
+  },
+  "contributions": {
+    "functions": [],
+    "routes": [
+      {
+        "id": "digital.modula.builder-onboarding.route.home",
+        "path": "/module/digital.modula.builder-onboarding",
+        "routeKind": "module",
+        "title": "Builder Onboarding"
+      },
+      {
+        "id": "digital.modula.builder-onboarding.route.settings",
+        "path": "/module/digital.modula.builder-onboarding/settings",
+        "routeKind": "settings",
+        "title": "Builder Onboarding settings"
+      }
+    ],
+    "settings": [
+      {
+        "id": "digital.modula.builder-onboarding.settings.main",
+        "schemaRef": "schemas/builder-onboarding-settings.v1.schema.json",
+        "scope": "installation",
+        "title": "Builder Onboarding settings"
+      }
+    ],
+    "widgets": [
+      {
+        "description": "How many onboarding steps are complete.",
+        "id": "digital.modula.builder-onboarding.widget.progress",
+        "title": "Onboarding progress"
+      }
+    ]
+  },
+  "dependencyGraph": {
+    "conflicts": [],
+    "optional": [],
+    "provides": [],
+    "recommended": [],
+    "replaces": [],
+    "requires": [
+      {
+        "moduleId": "digital.modula.builder-account",
+        "reason": "Builder Onboarding guides the account set up by Builder Account and requires it.",
+        "versionRange": ">=1.0.0 <2.0.0"
+      }
+    ],
+    "version": "2.0.0"
+  },
+  "description": "A checklist for getting set up in the Builder Programme: enrol, create a publisher, verify a namespace, draft a first module and submit it for Forge review. Every step is checked against real server state. Requires Builder Account.",
+  "eventBus": {
+    "items": [],
+    "version": "2.0.0"
+  },
+  "extensionProduct": {
+    "contributions": [],
+    "extensionPoints": [],
+    "graphPolicy": {
+      "maxDepth": 8,
+      "maxNodes": 128
+    },
+    "kind": "module",
+    "retention": {
+      "defaultMode": "KEEP_DATA",
+      "metadataNamespace": "digital.modula.builder-onboarding",
+      "supportsUserChoice": true
+    },
+    "targets": [],
+    "version": "1.0.0"
+  },
+  "hookRegistry": {
+    "items": [],
+    "version": "2.0.0"
+  },
+  "integrity": {
+    "manifestSha256": "06e1ef069710a0a03c617684e37e3c64e19100a31a5f8c6ec44a84c571339d4e"
+  },
+  "jobRegistry": {
+    "items": [],
+    "version": "2.0.0"
+  },
+  "license": {
+    "evidenceIds": [
+      "LICENSE",
+      "README.md",
+      "SECURITY.md"
+    ],
+    "spdx": "LicenseRef-Modula-First-Party",
+    "status": "firstParty"
+  },
+  "manifestVersion": 2,
+  "moduleId": "digital.modula.builder-onboarding",
+  "name": "Builder Onboarding",
+  "navigationRegistry": {
+    "items": [
+      {
+        "id": "digital.modula.builder-onboarding.navigation.route",
+        "kind": "route",
+        "target": "/module/digital.modula.builder-onboarding",
+        "title": "Builder Onboarding"
+      }
+    ],
+    "version": "2.0.0"
+  },
+  "permissions": [
+    {
+      "permission": "routes:register",
+      "reason": "Register the Builder Onboarding module host routes.",
+      "risk": "medium"
+    },
+    {
+      "permission": "events:subscribe",
+      "reason": "Route Builder Programme events to Builder Onboarding.",
+      "risk": "medium"
+    },
+    {
+      "permission": "settings:read",
+      "reason": "Read the reviewed Builder Onboarding settings for this installation.",
+      "risk": "low"
+    },
+    {
+      "permission": "settings:write",
+      "reason": "Update the reviewed Builder Onboarding settings for this installation.",
+      "risk": "medium"
+    },
+    {
+      "permission": "widgets:register",
+      "reason": "Offer a Builder Onboarding widget on the home screen.",
+      "risk": "medium"
+    }
+  ],
+  "publisher": {
+    "displayName": "Modula",
+    "publisherId": "modula",
+    "website": "https://modula.digital"
+  },
+  "sectionVersions": {
+    "accessibility": "2.1.0",
+    "actions": "2.1.0",
+    "ai": "2.1.0",
+    "apis": "2.1.0",
+    "appearance": "2.1.0",
+    "automation": "2.1.0",
+    "backend": "2.1.0",
+    "billing": "2.1.0",
+    "capabilities": "2.1.0",
+    "compatibilityMatrix": "2.1.0",
+    "dependencies": "2.1.0",
+    "diagnostics": "2.1.0",
+    "engines": "2.1.0",
+    "events": "2.1.0",
+    "exports": "2.1.0",
+    "functions": "2.1.0",
+    "hooks": "2.1.0",
+    "identity": "2.1.0",
+    "imports": "2.1.0",
+    "integrations": "2.1.0",
+    "jobs": "2.1.0",
+    "lifecycle": "2.1.0",
+    "localization": "2.1.0",
+    "marketplace": "2.1.0",
+    "metrics": "2.1.0",
+    "migrations": "2.1.0",
+    "navigation": "2.1.0",
+    "notifications": "2.1.0",
+    "offline": "2.1.0",
+    "onboarding": "2.1.0",
+    "optionalDependencies": "2.1.0",
+    "permissions": "2.1.0",
+    "realtime": "2.1.0",
+    "records": "2.1.0",
+    "routes": "2.1.0",
+    "search": "2.1.0",
+    "services": "2.1.0",
+    "settings": "2.1.0",
+    "storage": "2.1.0",
+    "synchronization": "2.1.0",
+    "telemetry": "2.1.0",
+    "ui": "2.1.0",
+    "versioning": "2.1.0",
+    "views": "2.1.0",
+    "widgets": "2.1.0"
+  },
+  "serviceRegistry": {
+    "items": [],
+    "version": "2.0.0"
+  },
+  "source": {
+    "commit": "c90842f6b6f96e534597a6f4be6552e9d8f8ff7a",
+    "manifestPath": "modula.module.json",
+    "provider": "github",
+    "releaseAssetName": "digital.modula.builder-onboarding-1.0.0.tgz",
+    "releaseTag": "digital.modula.builder-onboarding-v1.0.0",
+    "repository": "modula-mod/modula-builder-onboarding"
+  },
+  "standardVersion": "2.1.0",
+  "storageModel": {
+    "items": [],
+    "version": "2.0.0"
+  },
+  "trust": {
+    "requestedLevel": "firstParty"
+  },
+  "uiContributions": {
+    "items": [
+      {
+        "contract": "modula.builder-onboarding.card.v1",
+        "id": "digital.modula.builder-onboarding.ui.board",
+        "kind": "board-card",
+        "target": "board",
+        "title": "Builder Onboarding Board"
+      },
+      {
+        "contract": "modula.builder-onboarding.settings.v1",
+        "id": "digital.modula.builder-onboarding.ui.settings",
+        "kind": "settings-section",
+        "target": "settings",
+        "title": "Builder Onboarding Settings"
+      }
+    ],
+    "version": "2.0.0"
+  },
+  "version": "1.0.0",
+  "widgetRegistry": {
+    "items": [
+      {
+        "contract": "modula.builder-onboarding.widget.v1",
+        "id": "digital.modula.builder-onboarding.widget.progress",
+        "surface": "board",
+        "title": "Onboarding progress"
+      }
+    ],
+    "version": "2.0.0"
+  }
+}

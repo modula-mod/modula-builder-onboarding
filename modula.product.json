@@ -1,0 +1,83 @@
+{
+  "$schema": "https://modula.digital/schemas/product-standard/1.0/product.schema.json",
+  "dependencies": [
+    {
+      "id": "digital.modula.builder-account",
+      "kind": "required",
+      "type": "product",
+      "versionRange": "^1.0.0"
+    }
+  ],
+  "frontend": {
+    "mode": "declarative",
+    "artifact": {
+      "path": "frontend/frontend.manifest.json",
+      "mediaType": "application/vnd.modula.frontend+json",
+      "sha256": "356d5d71505a4efe711decd4156f82a741a799f56b44dd46bfb37a243a3b1430",
+      "schemaVersion": "1.0.0",
+      "entryView": "home"
+    }
+  },
+  "identity": {
+    "aliases": [],
+    "description": "A checklist for getting set up in the Builder Programme: enrol, create a publisher, verify a namespace, draft a first module and submit it for Forge review. Every step is checked against real server state. Requires Builder Account.",
+    "displayName": "Builder Onboarding",
+    "id": "digital.modula.builder-onboarding",
+    "kind": "module",
+    "slug": "builder-onboarding",
+    "status": "beta",
+    "subtitle": "Get set up as a builder, step by step.",
+    "version": "1.0.0",
+    "visibility": "beta"
+  },
+  "licence": {
+    "declaredByPublisher": true,
+    "evidence": [
+      "LICENSE"
+    ],
+    "spdx": "LicenseRef-Modula-First-Party"
+  },
+  "presentation": {
+    "icon": {
+      "alt": "Builder Onboarding icon",
+      "developmentAsset": false,
+      "height": 1024,
+      "mediaType": "image/svg+xml",
+      "path": "assets/icon.svg",
+      "role": "product.icon",
+      "sha256": "a98a452ce363e22c08e54703172403ea5f2a99458d0044f76a6db45c484bc8f8",
+      "width": 1024
+    }
+  },
+  "productStandard": "1.0",
+  "publisher": {
+    "displayName": "Modula",
+    "id": "modula",
+    "supportUrl": "https://modula.digital/support",
+    "website": "https://modula.digital"
+  },
+  "release": {
+    "builder": "modula-product-release",
+    "channel": "founder-alpha",
+    "notes": "Builder Onboarding 1.0.0 - a state-checked checklist for getting set up in the Builder Programme. Requires Builder Account 1.0.0, and Builder through it.",
+    "provenance": {
+      "frontendCommit": "0000000000000000000000000000000000000000",
+      "frontendSha256": "356d5d71505a4efe711decd4156f82a741a799f56b44dd46bfb37a243a3b1430",
+      "manifestSha256": "c0fcd41268338fccacda81b9d4bb4edf45ffb936cbb0844881b2d69b0a6360b1",
+      "sourceCommit": "0000000000000000000000000000000000000000"
+    }
+  },
+  "schema": "modula.product.1.0",
+  "security": {
+    "arbitraryRemoteCode": "forbidden-by-default",
+    "baseline": "mps-1.0",
+    "crossProductDatabaseAccess": "forbidden",
+    "rawUserBearerForwarding": "forbidden"
+  },
+  "source": {
+    "commit": "c90842f6b6f96e534597a6f4be6552e9d8f8ff7a",
+    "manifestPath": "modula.product.json",
+    "provider": "github",
+    "repository": "modula-mod/modula-builder-onboarding"
+  }
+}

@@ -1,0 +1,12 @@
+LicenseRef-Modula-First-Party
+
+Builder Onboarding - a first-party Modula module.
+
+Copyright (c) 2026 Modula. All rights reserved.
+
+This module is a first-party Modula module. It is not open source. It may
+not be copied, modified, distributed or used outside Modula without
+written permission from Modula.
+
+The module's license status in its manifest is `firstParty`, with this
+file and README.md and SECURITY.md as the license evidence.

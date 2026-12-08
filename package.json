@@ -1,0 +1,41 @@
+{
+  "dependencies": {
+    "@modula/product-ui": "file:../modula-product-standard/packages/product-ui"
+  },
+  "description": "Builder Onboarding - a first-party Modula module. A checklist for getting set up in the Builder Programme: enrol, create a publisher, verify a namespace, draft a first module and submit it for Forge review. Every step is checked against real server state. Requires Builder Account.",
+  "devDependencies": {
+    "@types/node": "^24.0.10",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "typescript": "~6.0.3",
+    "vitest": "^3.2.4"
+  },
+  "files": [
+    "dist",
+    "modula.product.json",
+    "modula.module.json",
+    "module.manifest.json",
+    "assets",
+    "schemas",
+    "frontend/frontend.manifest.json",
+    "frontend/builder-onboarding-frontend.summary.json",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "PRIVACY.md"
+  ],
+  "license": "LicenseRef-Modula-First-Party",
+  "main": "./dist/index.js",
+  "name": "@modula/builder-onboarding",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/compile-frontend.mjs && node scripts/build-frontend-manifest.mjs && node scripts/verify-frontend-architecture.mjs && node scripts/stamp-manifest-checksum.mjs",
+    "manifest:validate": "node scripts/validate-manifest.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "verify": "npm run build && npm test && node scripts/verify-release.mjs"
+  },
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "version": "1.0.0"
+}

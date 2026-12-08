@@ -1,0 +1,85 @@
+{
+  "moduleId": "digital.modula.builder-onboarding",
+  "version": "1.0.0",
+  "entry": "home",
+  "generator": "@modula/builder-onboarding build-frontend-manifest",
+  "routes": [
+    {
+      "path": "/module/digital.modula.builder-onboarding",
+      "screenId": "home",
+      "presentation": "push"
+    },
+    {
+      "path": "/module/digital.modula.builder-onboarding/settings",
+      "screenId": "settings",
+      "presentation": "push"
+    }
+  ],
+  "screens": [
+    {
+      "id": "home",
+      "title": "Builder Onboarding",
+      "description": "The onboarding checklist: five steps, each checked against real server state.",
+      "path": "/module/digital.modula.builder-onboarding",
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "permissionDenied",
+        "offline",
+        "unavailable"
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Builder Onboarding settings",
+      "description": "List page size and display density.",
+      "path": "/module/digital.modula.builder-onboarding/settings",
+      "states": [
+        "loading",
+        "error",
+        "permissionDenied",
+        "offline",
+        "unavailable"
+      ]
+    }
+  ],
+  "actions": [],
+  "navigation": {
+    "rootView": "home",
+    "tabs": [
+      {
+        "id": "home",
+        "viewId": "home",
+        "label": "Builder Onboarding"
+      },
+      {
+        "id": "settings",
+        "viewId": "settings",
+        "label": "Builder Onboarding settings"
+      }
+    ],
+    "backBehavior": "host"
+  },
+  "settings": {
+    "viewId": "settings"
+  },
+  "capabilities": {
+    "required": [],
+    "optional": []
+  },
+  "platformRequirements": {
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  },
+  "accessibility": {
+    "declaration": "host-baseline-with-product-semantics",
+    "screenReader": true,
+    "scalableText": true,
+    "keyboardNavigation": true,
+    "reduceMotion": true
+  }
+}

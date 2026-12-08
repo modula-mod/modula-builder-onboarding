@@ -1,0 +1,289 @@
+{
+  "$schema": "https://modula.digital/schemas/product-standard/1.0/frontend.schema.json",
+  "accessibility": {
+    "declaration": "host-baseline-with-product-semantics",
+    "keyboardNavigation": true,
+    "reduceMotion": true,
+    "scalableText": true,
+    "screenReader": true
+  },
+  "actions": [
+    {
+      "family": "route.open",
+      "id": "openSettings",
+      "label": "Open builder onboarding settings",
+      "route": "/settings"
+    },
+    {
+      "family": "settings.update",
+      "id": "saveSettings",
+      "inputBinding": "onboardingSettings",
+      "label": "Save settings"
+    }
+  ],
+  "capabilities": {
+    "optional": [],
+    "required": []
+  },
+  "entry": "home",
+  "frontendSchemaVersion": "1.0.0",
+  "hostRuntime": {
+    "versionRange": ">=1.0.0 <2.0.0"
+  },
+  "mode": "declarative",
+  "mpsVersion": "1.0",
+  "navigation": {
+    "backBehavior": "host",
+    "rootView": "home",
+    "tabs": [
+      {
+        "id": "home",
+        "label": "Builder Onboarding",
+        "viewId": "home"
+      },
+      {
+        "id": "settings",
+        "label": "Builder Onboarding settings",
+        "viewId": "settings"
+      }
+    ]
+  },
+  "platformRequirements": {
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  },
+  "productId": "digital.modula.builder-onboarding",
+  "releaseVersion": "1.0.0",
+  "routes": [
+    {
+      "path": "/",
+      "viewId": "home"
+    },
+    {
+      "path": "/settings",
+      "viewId": "settings"
+    }
+  ],
+  "schema": "modula.frontend.1.0",
+  "settings": {
+    "viewId": "settings"
+  },
+  "views": [
+    {
+      "id": "home",
+      "kind": "dashboard",
+      "root": {
+        "children": [
+          {
+            "children": [
+              {
+                "text": "Get set up in the Builder Programme, step by step. Each step is checked against real server state - nothing is ticked by hand.",
+                "type": "text"
+              }
+            ],
+            "text": "Builder Onboarding",
+            "type": "section"
+          },
+          {
+            "children": [
+              {
+                "text": "Complete when your programme state is ACTIVE. A pending enrolment shows as awaiting approval, not complete.",
+                "type": "text",
+                "variant": "subtitle"
+              },
+              {
+                "text": "Do it in Builder: /module/digital.modula.builder/enrolment",
+                "type": "text",
+                "variant": "subtitle"
+              }
+            ],
+            "text": "1. Enrol in the programme",
+            "type": "section"
+          },
+          {
+            "children": [
+              {
+                "text": "Complete when you have at least one publisher.",
+                "type": "text",
+                "variant": "subtitle"
+              },
+              {
+                "text": "Do it in Builder: /module/digital.modula.builder/publishers",
+                "type": "text",
+                "variant": "subtitle"
+              }
+            ],
+            "text": "2. Create your publisher",
+            "type": "section"
+          },
+          {
+            "children": [
+              {
+                "text": "Complete when any namespace on any of your publishers is verified.",
+                "type": "text",
+                "variant": "subtitle"
+              },
+              {
+                "text": "Do it in Builder: /module/digital.modula.builder/publishers",
+                "type": "text",
+                "variant": "subtitle"
+              }
+            ],
+            "text": "3. Claim and verify a namespace",
+            "type": "section"
+          },
+          {
+            "children": [
+              {
+                "text": "Complete when you have a Forge draft, or a developer product already exists.",
+                "type": "text",
+                "variant": "subtitle"
+              },
+              {
+                "text": "Do it in Builder: /module/digital.modula.builder/submissions",
+                "type": "text",
+                "variant": "subtitle"
+              }
+            ],
+            "text": "4. Draft your first module",
+            "type": "section"
+          },
+          {
+            "children": [
+              {
+                "text": "Complete when a draft has been submitted for review.",
+                "type": "text",
+                "variant": "subtitle"
+              },
+              {
+                "text": "Do it in Builder: /module/digital.modula.builder/submissions",
+                "type": "text",
+                "variant": "subtitle"
+              }
+            ],
+            "text": "5. Submit for Forge review",
+            "type": "section"
+          },
+          {
+            "children": [
+              {
+                "text": "When every step above is complete, onboarding is done: you are enrolled, publishing under a verified namespace, and your first module is in Forge review.",
+                "type": "text"
+              }
+            ],
+            "text": "Done",
+            "type": "section"
+          }
+        ],
+        "type": "stack"
+      },
+      "states": {
+        "empty": {
+          "text": "Nothing here yet",
+          "type": "emptyState"
+        },
+        "error": {
+          "text": "Something went wrong",
+          "type": "errorState"
+        },
+        "loading": {
+          "text": "Loading...",
+          "type": "loadingState"
+        }
+      },
+      "title": "Builder Onboarding"
+    },
+    {
+      "bindings": [
+        {
+          "id": "onboardingSettings",
+          "source": "installation"
+        }
+      ],
+      "id": "settings",
+      "kind": "settings",
+      "root": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "binding": "onboardingSettings",
+                    "field": {
+                      "id": "listPageSize",
+                      "label": "List page size (5-100)",
+                      "type": "text",
+                      "validation": {
+                        "pattern": "^[0-9]+$"
+                      }
+                    },
+                    "type": "field"
+                  }
+                ],
+                "text": "Lists",
+                "type": "section"
+              },
+              {
+                "children": [
+                  {
+                    "binding": "onboardingSettings",
+                    "field": {
+                      "id": "displayDensity",
+                      "label": "How dense the lists render",
+                      "options": [
+                        {
+                          "label": "Comfortable",
+                          "value": "comfortable"
+                        },
+                        {
+                          "label": "Compact",
+                          "value": "compact"
+                        }
+                      ],
+                      "type": "singleSelect"
+                    },
+                    "type": "field"
+                  }
+                ],
+                "text": "Display",
+                "type": "section"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Save applies the settings above to this installation.",
+                    "type": "text"
+                  },
+                  {
+                    "action": "saveSettings",
+                    "text": "Save settings",
+                    "type": "button"
+                  }
+                ],
+                "text": "Save",
+                "type": "section"
+              }
+            ],
+            "type": "section"
+          }
+        ],
+        "type": "stack"
+      },
+      "states": {
+        "error": {
+          "text": "Something went wrong",
+          "type": "errorState"
+        },
+        "loading": {
+          "text": "Loading...",
+          "type": "loadingState"
+        }
+      },
+      "title": "Builder Onboarding settings"
+    }
+  ]
+}
